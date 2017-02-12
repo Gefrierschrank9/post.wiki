@@ -1,0 +1,1 @@
+<a href="http://gefrierschrank-tester.com" rel="follow">Gefrierschrank Test</a> : Ratgeber-Seite für den Kauf eines Gefrierschranks, verschiedene zusammengefasste Testergebnisse aus anderweitigen Testportalen, Besonderheiten beim Kauf eines Gefrierschranks, Vergleich von verschiedenen Gefrierschränken
